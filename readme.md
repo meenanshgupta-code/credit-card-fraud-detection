@@ -6,9 +6,9 @@ A three-stage machine learning and risk-engineering portfolio covering the full 
 
 | Stage | Module | Core Problem Solved | Key Methods & Stack |
 |---|---|---|---|
-| **01** | [`01_tabular_fraud_detection/`](./01_tabular_fraud_detection) | Imbalanced point-transaction scoring & explainable analyst review | Logistic Regression vs. XGBoost, chronological `70/15/15` split, PR-AUC threshold tuning, SHAP reason codes, Streamlit dashboard |
-| **02** | [`02_graph_fraud_ring_detection/`](./02_graph_fraud_ring_detection) | Coordinated fraud rings missed by row-level models | Strictly causal `NetworkX` motifs (bounded BFS cycles, 2-hop diamonds, pass-through symmetry, PageRank, Louvain), TreeSHAP, connected-component ring triage |
-| **03** | [`03_anomaly_and_drift_monitoring/`](./03_anomaly_and_drift_monitoring) | Unseen zero-day attacks & silent production distribution drift | Zero-label Isolation Forest + PyTorch Autoencoder ensemble, PSI & KS-test drift governance, contamination-guarded retraining |
+| **01** | [`01_tabular_fraud_detection/`](./transaction_fraud) | Imbalanced point-transaction scoring & explainable analyst review | Logistic Regression vs. XGBoost, chronological `70/15/15` split, PR-AUC threshold tuning, SHAP reason codes, Streamlit dashboard |
+| **02** | [`02_graph_fraud_ring_detection/`](./fraud_ring_dtxn) | Coordinated fraud rings missed by row-level models | Strictly causal `NetworkX` motifs (bounded BFS cycles, 2-hop diamonds, pass-through symmetry, PageRank, Louvain), TreeSHAP, connected-component ring triage |
+| **03** | [`03_anomaly_and_drift_monitoring/`](./anomaly_and_drift_monitoring) | Unseen zero-day attacks & silent production distribution drift | Zero-label Isolation Forest + PyTorch Autoencoder ensemble, PSI & KS-test drift governance, contamination-guarded retraining |
 
 ## Shared Engineering Standards
 * **Zero Temporal Leakage:** Every module enforces chronological splitting and past-only feature engineering—no future transactions leak into training, scaling, or threshold selection.
