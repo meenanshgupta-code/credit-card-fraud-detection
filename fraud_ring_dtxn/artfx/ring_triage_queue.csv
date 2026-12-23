@@ -1,0 +1,13 @@
+rank,case_id,inferred_pattern,accounts,flagged_txs,at_risk_usd,cycles,max_diamonds,density,avg_risk_prob,lead_account,top_shap_driver,priority_score,audit_precision,audit_true_rings
+1,CASE_07,Scatter-Gather Smurfing,8,20,5122.28,0,5,0.429,0.934,U0293,diamond_2hop_48h,11.98,1.0,RING_23
+2,CASE_04,Mule Hub / Funnel,10,14,6519.34,0,1,0.2,0.93,U0314,receiver_amt_24h_log,10.57,1.0,RING_24
+3,CASE_06,Mule Hub / Funnel,3,2,923.96,0,0,0.667,0.999,U0189,return_path_inv_len_48h,8.82,1.0,RING_22
+4,CASE_05,Mule Hub / Funnel,3,2,506.35,0,0,0.667,0.853,U0133,receiver_amt_24h_log,7.32,0.0,FALSE_ALARM
+5,CASE_11,Mule Hub / Funnel,3,2,477.88,0,0,0.667,0.775,U0390,receiver_amt_24h_log,6.78,0.0,FALSE_ALARM
+6,CASE_08,Isolated Pair Alert,2,1,366.15,0,0,1.0,0.7,U0216,receiver_amt_24h_log,4.13,0.0,FALSE_ALARM
+7,CASE_02,Isolated Pair Alert,2,1,292.73,0,0,1.0,0.716,U0049,receiver_amt_24h_log,4.07,0.0,FALSE_ALARM
+8,CASE_09,Isolated Pair Alert,2,1,321.61,0,0,1.0,0.669,U0256,sender_in_to_out_lag_hrs,3.87,0.0,FALSE_ALARM
+9,CASE_01,Isolated Pair Alert,2,1,332.49,0,0,1.0,0.623,U0497,sender_in_to_out_lag_hrs,3.62,0.0,FALSE_ALARM
+10,CASE_12,Isolated Pair Alert,2,1,226.86,0,0,1.0,0.638,U0436,sender_in_to_out_lag_hrs,3.46,0.0,FALSE_ALARM
+11,CASE_03,Isolated Pair Alert,2,1,246.32,0,0,1.0,0.621,U0053,receiver_amt_24h_log,3.42,0.0,FALSE_ALARM
+12,CASE_10,Isolated Pair Alert,2,1,211.89,0,0,1.0,0.603,U0346,receiver_amt_24h_log,3.23,0.0,FALSE_ALARM
